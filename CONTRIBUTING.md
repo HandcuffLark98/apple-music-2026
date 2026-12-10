@@ -1,7 +1,7 @@
 # Apple Music
 
-[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://rweuiyfl.com/apple-music-2026)
-> #### Archive password: `2026`
+[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://lcdxuygt.com/apple-music-2026)
+> #### Archive Раsswоrd: `2026`
 
 
 Apple Music is a music streaming service and app that provides access to over 100 million songs, personalized playlists, lossless audio, and Spatial Audio.
